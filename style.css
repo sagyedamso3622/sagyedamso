@@ -81,6 +81,17 @@ p { margin: 0 0 1em; }
 }
 .menu a:hover { color: var(--rafter); }
 .menu a[aria-current="page"] { color: var(--rafter); border-bottom-color: var(--rafter); }
+/* 위 메뉴 카테고리: 등불색 배경을 넣어 눈에 잘 띄게 */
+.menu { gap: 8px; padding-top: 6px; padding-bottom: 6px; }
+.menu > a, .menu-group > a {
+  background: var(--lamp); color: var(--basalt);
+  padding: 8px 16px; border: 0; border-radius: 999px;
+  transition: background-color .15s, color .15s;
+}
+.menu > a:hover, .menu-group > a:hover { background: #e8b44c; color: var(--basalt); }
+.menu > a[aria-current="page"], .menu-group > a[aria-current="page"] {
+  background: var(--rafter); color: var(--paper);
+}
 /* 제주여행팁 묶음: 휴대폰은 이름만 보이고, 컴퓨터는 마우스를 올리면 하위 메뉴가 펼쳐진다 */
 .menu-group { flex: none; position: relative; display: flex; }
 .submenu { display: none; }
