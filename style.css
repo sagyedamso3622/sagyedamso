@@ -301,7 +301,9 @@ figure img { width: 100%; border-radius: 3px; background: var(--rule); }
 .contact h2 {
   display: inline-block; background: var(--lamp); color: var(--basalt);
   padding: 8px 22px; border-radius: 999px;
+  font-size: clamp(1.3rem, 3.6vw, 2.1rem);
 }
+@media (max-width: 420px) { .contact h2 { padding: 7px 16px; } }
 .address dd .text-link { display: inline-block; margin-top: 4px; }
 
 .footer {
