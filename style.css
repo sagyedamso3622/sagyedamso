@@ -297,6 +297,11 @@ figure img { width: 100%; border-radius: 3px; background: var(--rule); }
 /* ---------- contact & footer ---------- */
 .contact { padding-bottom: clamp(56px, 9vw, 112px); }
 .contact .cta-row { margin: 8px 0 28px; }
+/* 문의 제목: 위 메뉴와 같은 등불색 배경 */
+.contact h2 {
+  display: inline-block; background: var(--lamp); color: var(--basalt);
+  padding: 8px 22px; border-radius: 999px;
+}
 .address dd .text-link { display: inline-block; margin-top: 4px; }
 
 .footer {
