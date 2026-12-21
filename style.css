@@ -59,7 +59,9 @@ p { margin: 0 0 1em; }
 .brand {
   font-family: var(--serif); font-weight: 700; font-size: clamp(1.35rem, 2.4vw, 1.6rem);
   margin: 0; color: var(--basalt); text-decoration: none; white-space: nowrap;
+  display: inline-flex; align-items: center;
 }
+.brand-logo { height: 1.9em; width: auto; margin-right: 10px; }
 .brand-en {
   font-family: var(--serif); font-weight: 700; font-size: .62em;
   color: var(--paper); background: var(--basalt); letter-spacing: .05em;
