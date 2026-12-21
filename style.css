@@ -138,10 +138,16 @@ nav.subtabs { display: flex; gap: 8px; margin-top: 24px; }
   display: grid; gap: 2px 24px; padding: 16px 0;
   text-decoration: none; color: var(--basalt);
 }
-@media (min-width: 640px) { .tour a { grid-template-columns: 8.5em 1fr; align-items: baseline; } }
-.tour .t { font-family: var(--serif); font-weight: 700; font-size: 1.15rem; }
+@media (min-width: 640px) { .tour a { grid-template-columns: 10em 1fr; align-items: center; } }
+/* 둘러보기 제목: 위 메뉴와 같은 등불색 배경 */
+.tour .t {
+  font-family: var(--serif); font-weight: 700; font-size: 1.15rem;
+  justify-self: start; background: var(--lamp); color: var(--basalt);
+  padding: 6px 16px; border-radius: 999px;
+  transition: background-color .15s;
+}
 .tour .d { color: #4a4b46; }
-.tour a:hover .t { color: var(--rafter); text-decoration: underline; text-underline-offset: 4px; }
+.tour a:hover .t { background: #e8b44c; }
 
 .hero-inner {
   display: grid; gap: 36px;
